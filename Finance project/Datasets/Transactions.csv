@@ -1,0 +1,181 @@
+Date,Description,Amount,Category,Account,Type
+2025-01-01,Entertainment transaction 1,5990,Entertainment,KCB,Expense
+2025-01-02,Entertainment transaction 2,6334,Entertainment,Equity Bank,Expense
+2025-01-03,Freelance transaction 3,112498,Freelance,Co-op Bank,Income
+2025-01-04,Savings/Investments transaction 4,53090,Savings/Investments,Credit Card,Expense
+2025-01-05,Other Income transaction 5,87955,Other Income,Credit Card,Income
+2025-01-06,Other Income transaction 6,128355,Other Income,Co-op Bank,Income
+2025-01-07,Food transaction 7,7196,Food,Savings,Expense
+2025-01-08,Freelance transaction 8,50658,Freelance,Equity Bank,Income
+2025-01-09,Other Income transaction 9,84150,Other Income,Credit Card,Income
+2025-01-10,Investment Income transaction 10,92435,Investment Income,Savings,Income
+2025-01-11,Transport transaction 11,4356,Transport,KCB,Expense
+2025-01-12,Rent transaction 12,36502,Rent,Equity Bank,Expense
+2025-01-13,Utilities transaction 13,10853,Utilities,Equity Bank,Expense
+2025-01-14,Food transaction 14,3412,Food,Equity Bank,Expense
+2025-01-15,Shopping transaction 15,7699,Shopping,Savings,Expense
+2025-01-16,Shopping transaction 16,8826,Shopping,Credit Card,Expense
+2025-01-17,Food transaction 17,4743,Food,Savings,Expense
+2025-01-18,Healthcare transaction 18,11405,Healthcare,Equity Bank,Expense
+2025-01-19,Entertainment transaction 19,7473,Entertainment,Savings,Expense
+2025-01-20,Healthcare transaction 20,1595,Healthcare,Credit Card,Expense
+2025-01-21,Shopping transaction 21,8229,Shopping,Savings,Expense
+2025-01-22,Other Income transaction 22,114812,Other Income,Co-op Bank,Income
+2025-01-23,Salary transaction 23,111807,Salary,Equity Bank,Income
+2025-01-24,Utilities transaction 24,9171,Utilities,Co-op Bank,Expense
+2025-01-25,Freelance transaction 25,86228,Freelance,M-Pesa,Income
+2025-01-26,Salary transaction 26,87592,Salary,Savings,Income
+2025-01-27,Shopping transaction 27,5858,Shopping,KCB,Expense
+2025-01-28,Transport transaction 28,13466,Transport,Co-op Bank,Expense
+2025-01-29,Food transaction 29,6984,Food,Savings,Expense
+2025-01-30,Savings/Investments transaction 30,25067,Savings/Investments,Equity Bank,Expense
+2025-01-31,Freelance transaction 31,60222,Freelance,Credit Card,Income
+2025-02-01,Transport transaction 32,11765,Transport,KCB,Expense
+2025-02-02,Transport transaction 33,15748,Transport,Credit Card,Expense
+2025-02-03,Entertainment transaction 34,7985,Entertainment,Credit Card,Expense
+2025-02-04,Rent transaction 35,22206,Rent,Equity Bank,Expense
+2025-02-05,Salary transaction 36,75015,Salary,M-Pesa,Income
+2025-02-06,Savings/Investments transaction 37,34403,Savings/Investments,Credit Card,Expense
+2025-02-07,Freelance transaction 38,81044,Freelance,KCB,Income
+2025-02-08,Salary transaction 39,87623,Salary,KCB,Income
+2025-02-09,Utilities transaction 40,11417,Utilities,Equity Bank,Expense
+2025-02-10,Rent transaction 41,33252,Rent,Credit Card,Expense
+2025-02-11,Utilities transaction 42,4227,Utilities,Savings,Expense
+2025-02-12,Transport transaction 43,11030,Transport,Savings,Expense
+2025-02-13,Healthcare transaction 44,7992,Healthcare,M-Pesa,Expense
+2025-02-14,Investment Income transaction 45,31776,Investment Income,Savings,Income
+2025-02-15,Transport transaction 46,8326,Transport,Credit Card,Expense
+2025-02-16,Rent transaction 47,26413,Rent,Co-op Bank,Expense
+2025-02-17,Food transaction 48,1463,Food,KCB,Expense
+2025-02-18,Savings/Investments transaction 49,15304,Savings/Investments,Savings,Expense
+2025-02-19,Rent transaction 50,28585,Rent,Savings,Expense
+2025-02-20,Freelance transaction 51,134953,Freelance,KCB,Income
+2025-02-21,Rent transaction 52,33191,Rent,M-Pesa,Expense
+2025-02-22,Investment Income transaction 53,128041,Investment Income,Savings,Income
+2025-02-23,Salary transaction 54,63623,Salary,M-Pesa,Income
+2025-02-24,Healthcare transaction 55,5849,Healthcare,Co-op Bank,Expense
+2025-02-25,Savings/Investments transaction 56,38309,Savings/Investments,Savings,Expense
+2025-02-26,Other Income transaction 57,37688,Other Income,Credit Card,Income
+2025-02-27,Utilities transaction 58,8377,Utilities,Credit Card,Expense
+2025-02-28,Shopping transaction 59,6887,Shopping,M-Pesa,Expense
+2025-03-01,Freelance transaction 60,134893,Freelance,Co-op Bank,Income
+2025-03-02,Utilities transaction 61,7698,Utilities,Savings,Expense
+2025-03-03,Freelance transaction 62,120742,Freelance,KCB,Income
+2025-03-04,Shopping transaction 63,2443,Shopping,M-Pesa,Expense
+2025-03-05,Savings/Investments transaction 64,35078,Savings/Investments,Equity Bank,Expense
+2025-03-06,Transport transaction 65,8955,Transport,M-Pesa,Expense
+2025-03-07,Freelance transaction 66,46918,Freelance,Credit Card,Income
+2025-03-08,Shopping transaction 67,6887,Shopping,Equity Bank,Expense
+2025-03-09,Utilities transaction 68,12435,Utilities,M-Pesa,Expense
+2025-03-10,Other Income transaction 69,45932,Other Income,Co-op Bank,Income
+2025-03-11,Shopping transaction 70,10848,Shopping,M-Pesa,Expense
+2025-03-12,Savings/Investments transaction 71,13154,Savings/Investments,Savings,Expense
+2025-03-13,Savings/Investments transaction 72,24183,Savings/Investments,Savings,Expense
+2025-03-14,Other Income transaction 73,30539,Other Income,Credit Card,Income
+2025-03-15,Healthcare transaction 74,11975,Healthcare,Credit Card,Expense
+2025-03-16,Rent transaction 75,36172,Rent,Equity Bank,Expense
+2025-03-17,Investment Income transaction 76,102505,Investment Income,Credit Card,Income
+2025-03-18,Entertainment transaction 77,8952,Entertainment,Savings,Expense
+2025-03-19,Salary transaction 78,111831,Salary,Savings,Income
+2025-03-20,Savings/Investments transaction 79,45986,Savings/Investments,M-Pesa,Expense
+2025-03-21,Savings/Investments transaction 80,16555,Savings/Investments,KCB,Expense
+2025-03-22,Shopping transaction 81,1645,Shopping,Credit Card,Expense
+2025-03-23,Healthcare transaction 82,4036,Healthcare,KCB,Expense
+2025-03-24,Transport transaction 83,17409,Transport,Co-op Bank,Expense
+2025-03-25,Utilities transaction 84,7622,Utilities,M-Pesa,Expense
+2025-03-26,Salary transaction 85,99543,Salary,KCB,Income
+2025-03-27,Savings/Investments transaction 86,52447,Savings/Investments,M-Pesa,Expense
+2025-03-28,Healthcare transaction 87,11316,Healthcare,Credit Card,Expense
+2025-03-29,Transport transaction 88,1860,Transport,Co-op Bank,Expense
+2025-03-30,Entertainment transaction 89,1206,Entertainment,KCB,Expense
+2025-03-31,Utilities transaction 90,790,Utilities,Co-op Bank,Expense
+2025-04-01,Shopping transaction 91,1784,Shopping,KCB,Expense
+2025-04-02,Salary transaction 92,57745,Salary,Credit Card,Income
+2025-04-03,Savings/Investments transaction 93,48631,Savings/Investments,Equity Bank,Expense
+2025-04-04,Healthcare transaction 94,2286,Healthcare,Equity Bank,Expense
+2025-04-05,Investment Income transaction 95,124713,Investment Income,Equity Bank,Income
+2025-04-06,Rent transaction 96,29560,Rent,KCB,Expense
+2025-04-07,Shopping transaction 97,6196,Shopping,Equity Bank,Expense
+2025-04-08,Transport transaction 98,11447,Transport,Co-op Bank,Expense
+2025-04-09,Freelance transaction 99,114912,Freelance,Savings,Income
+2025-04-10,Rent transaction 100,34039,Rent,Credit Card,Expense
+2025-04-11,Utilities transaction 101,6602,Utilities,Savings,Expense
+2025-04-12,Savings/Investments transaction 102,22966,Savings/Investments,Credit Card,Expense
+2025-04-13,Food transaction 103,17758,Food,Credit Card,Expense
+2025-04-14,Food transaction 104,10707,Food,Equity Bank,Expense
+2025-04-15,Healthcare transaction 105,3091,Healthcare,Co-op Bank,Expense
+2025-04-16,Entertainment transaction 106,6291,Entertainment,Savings,Expense
+2025-04-17,Shopping transaction 107,5915,Shopping,Credit Card,Expense
+2025-04-18,Other Income transaction 108,57093,Other Income,KCB,Income
+2025-04-19,Utilities transaction 109,7399,Utilities,Co-op Bank,Expense
+2025-04-20,Food transaction 110,9111,Food,KCB,Expense
+2025-04-21,Shopping transaction 111,10161,Shopping,Co-op Bank,Expense
+2025-04-22,Investment Income transaction 112,76990,Investment Income,M-Pesa,Income
+2025-04-23,Rent transaction 113,23081,Rent,Equity Bank,Expense
+2025-04-24,Investment Income transaction 114,71175,Investment Income,Credit Card,Income
+2025-04-25,Salary transaction 115,70543,Salary,Co-op Bank,Income
+2025-04-26,Other Income transaction 116,38500,Other Income,Co-op Bank,Income
+2025-04-27,Shopping transaction 117,8730,Shopping,Savings,Expense
+2025-04-28,Transport transaction 118,14084,Transport,Credit Card,Expense
+2025-04-29,Investment Income transaction 119,34435,Investment Income,Co-op Bank,Income
+2025-04-30,Investment Income transaction 120,120981,Investment Income,Credit Card,Income
+2025-05-01,Utilities transaction 121,11751,Utilities,Equity Bank,Expense
+2025-05-02,Entertainment transaction 122,10427,Entertainment,M-Pesa,Expense
+2025-05-03,Entertainment transaction 123,10862,Entertainment,Equity Bank,Expense
+2025-05-04,Entertainment transaction 124,3449,Entertainment,Savings,Expense
+2025-05-05,Food transaction 125,12722,Food,Equity Bank,Expense
+2025-05-06,Savings/Investments transaction 126,21540,Savings/Investments,Co-op Bank,Expense
+2025-05-07,Other Income transaction 127,82679,Other Income,Equity Bank,Income
+2025-05-08,Other Income transaction 128,113223,Other Income,KCB,Income
+2025-05-09,Utilities transaction 129,7433,Utilities,KCB,Expense
+2025-05-10,Rent transaction 130,27052,Rent,KCB,Expense
+2025-05-11,Utilities transaction 131,8602,Utilities,M-Pesa,Expense
+2025-05-12,Food transaction 132,18250,Food,Savings,Expense
+2025-05-13,Other Income transaction 133,63494,Other Income,Credit Card,Income
+2025-05-14,Freelance transaction 134,125386,Freelance,M-Pesa,Income
+2025-05-15,Entertainment transaction 135,10417,Entertainment,Credit Card,Expense
+2025-05-16,Rent transaction 136,25974,Rent,Savings,Expense
+2025-05-17,Food transaction 137,12138,Food,Co-op Bank,Expense
+2025-05-18,Salary transaction 138,85692,Salary,Co-op Bank,Income
+2025-05-19,Food transaction 139,6788,Food,M-Pesa,Expense
+2025-05-20,Transport transaction 140,16848,Transport,KCB,Expense
+2025-05-21,Food transaction 141,5904,Food,Credit Card,Expense
+2025-05-22,Utilities transaction 142,4040,Utilities,Co-op Bank,Expense
+2025-05-23,Transport transaction 143,14384,Transport,M-Pesa,Expense
+2025-05-24,Savings/Investments transaction 144,12728,Savings/Investments,Credit Card,Expense
+2025-05-25,Transport transaction 145,15312,Transport,Savings,Expense
+2025-05-26,Salary transaction 146,49466,Salary,Savings,Income
+2025-05-27,Utilities transaction 147,1317,Utilities,Savings,Expense
+2025-05-28,Shopping transaction 148,8935,Shopping,Co-op Bank,Expense
+2025-05-29,Other Income transaction 149,114112,Other Income,Savings,Income
+2025-05-30,Utilities transaction 150,4236,Utilities,M-Pesa,Expense
+2025-05-31,Salary transaction 151,46545,Salary,Equity Bank,Income
+2025-06-01,Freelance transaction 152,128033,Freelance,Co-op Bank,Income
+2025-06-02,Entertainment transaction 153,4930,Entertainment,KCB,Expense
+2025-06-03,Other Income transaction 154,73136,Other Income,Equity Bank,Income
+2025-06-04,Rent transaction 155,33516,Rent,Credit Card,Expense
+2025-06-05,Salary transaction 156,75343,Salary,Equity Bank,Income
+2025-06-06,Transport transaction 157,14607,Transport,Co-op Bank,Expense
+2025-06-07,Utilities transaction 158,10472,Utilities,M-Pesa,Expense
+2025-06-08,Utilities transaction 159,3741,Utilities,Savings,Expense
+2025-06-09,Salary transaction 160,128605,Salary,KCB,Income
+2025-06-10,Freelance transaction 161,119246,Freelance,Credit Card,Income
+2025-06-11,Entertainment transaction 162,5449,Entertainment,Savings,Expense
+2025-06-12,Utilities transaction 163,7219,Utilities,Co-op Bank,Expense
+2025-06-13,Shopping transaction 164,3672,Shopping,KCB,Expense
+2025-06-14,Healthcare transaction 165,1104,Healthcare,Savings,Expense
+2025-06-15,Savings/Investments transaction 166,29312,Savings/Investments,Credit Card,Expense
+2025-06-16,Food transaction 167,4427,Food,Co-op Bank,Expense
+2025-06-17,Entertainment transaction 168,5510,Entertainment,Co-op Bank,Expense
+2025-06-18,Salary transaction 169,86642,Salary,Savings,Income
+2025-06-19,Freelance transaction 170,55354,Freelance,Savings,Income
+2025-06-20,Freelance transaction 171,42640,Freelance,M-Pesa,Income
+2025-06-21,Shopping transaction 172,4184,Shopping,Co-op Bank,Expense
+2025-06-22,Transport transaction 173,9462,Transport,M-Pesa,Expense
+2025-06-23,Food transaction 174,11775,Food,Credit Card,Expense
+2025-06-24,Utilities transaction 175,5068,Utilities,Equity Bank,Expense
+2025-06-25,Investment Income transaction 176,127023,Investment Income,Equity Bank,Income
+2025-06-26,Other Income transaction 177,52355,Other Income,Co-op Bank,Income
+2025-06-27,Savings/Investments transaction 178,50810,Savings/Investments,Credit Card,Expense
+2025-06-28,Salary transaction 179,103752,Salary,Co-op Bank,Income
+2025-06-29,Utilities transaction 180,1524,Utilities,Co-op Bank,Expense
